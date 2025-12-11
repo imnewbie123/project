@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "student-avatar",
+      "description": "Student avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjU0NTgyNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "subjectMath",
+      "description": "Mathematics subject image",
+      "imageUrl": "https://images.unsplash.com/photo-1758685734311-f25c8d2de991?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2hhbGtib2FyZCUyMGVxdWF0aW9uc3xlbnwwfHx8fDE3NjU0NzU2NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chalkboard equations"
+    },
+    {
+      "id": "subjectScience",
+      "description": "Science subject image",
+      "imageUrl": "https://images.unsplash.com/photo-1541689588306-8847082e1c1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYWJvcmF0b3J5JTIwYmVha2Vyc3xlbnwwfHx8fDE3NjU0NzU2NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laboratory beakers"
+    },
+    {
+      "id": "subjectHistory",
+      "description": "History subject image",
+      "imageUrl": "https://images.unsplash.com/photo-1610025074349-692706795cc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbmNpZW50JTIwcnVpbnN8ZW58MHx8fHwxNzY1NDY3MjAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ancient ruins"
+    },
+    {
+      "id": "subjectEnglish",
+      "description": "English subject image",
+      "imageUrl": "https://images.unsplash.com/photo-1536985576470-b7e4a0363a19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxib29rcyUyMGxpYnJhcnl8ZW58MHx8fHwxNzY1NDE2OTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "books library"
+    }
+  ]
+}
